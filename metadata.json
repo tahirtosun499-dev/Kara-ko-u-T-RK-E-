@@ -1,0 +1,6 @@
+{
+  "name": "Kara Koğuş",
+  "description": "Dört bölümden oluşan, dinamik korku müzikli ve birinci şahıs üç boyutlu hayatta kalma korku oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
